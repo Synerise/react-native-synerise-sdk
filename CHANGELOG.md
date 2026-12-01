@@ -1,6 +1,18 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## [2.0.4] - 2026-12-01
+
+### Fixed
+- [iOS] Issue with in-app messages that are triggered by more than one event. After the in-app messaging data was read again (for example, after the application restart, sign-in or definitions refresh), only one random event trigger was kept for each campaign. The problem occurred since version 2.0.1.
+- [iOS] Issue with inline in-app messages that are assigned to more than one placement. After the in-app messaging data was read again, only one random placement was kept for each campaign. The problem occurred since version 2.0.1.
+
+### Changed
+- Update of native SDK's dependencies.
+- [iOS] Optimization of the in-app messaging module.
+- Improvements to stability.
+
+
 ## [2.0.3] - 2026-11-17
 
 ### Fixed
