@@ -8,7 +8,7 @@
 
 #import "RNSyneriseInitializer.h"
 
-NSString * const SNRSyneriseSDKPluginVersion = @"2.0.4";
+NSString * const SNRSyneriseSDKPluginVersion = @"2.1.0";
 
 @implementation RNSyneriseInitializer
 
