@@ -1,6 +1,24 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## [2.1.0] - 2026-12-10
+
+IMPORTANT:
+- [iOS] Minimum deployment target is changed to iOS 15.0 (required by the native iOS SDK 6.2.0). Xcode 27 does not support deployment targets lower than iOS 15.0, and from April 2027 the App Store will not accept apps with a deployment target lower than iOS 15.0. Set the deployment target of your app and its extensions to iOS 15.0 or higher (and `platform :ios` in `ios/Podfile`).
+- [iOS] CocoaPods trunk became read-only on December 2, 2026. From this version, the native SDK comes with the plugin, not from CocoaPods trunk. If your `Podfile` declares `pod 'SyneriseSDK'`:
+  - In the app target, remove it.
+  - In notification extension targets, replace it with `pod 'SyneriseSDK', :path => '../node_modules/react-native-synerise-sdk/ios'`. Adjust the path if `node_modules` is in a different place (for example, in a monorepo).
+
+See README or documentation for details.
+
+### Changed
+- [iOS] Update of the native iOS SDK to 6.2.0.
+- [iOS] Increased time limits in the notification service extension, so that operations and network requests are more likely to complete on slow connections.
+- [iOS] Optimization of the notification service extension processing.
+- [iOS] Optimization of the in-app messaging module.
+- Improvements to stability.
+
+
 ## [2.0.4] - 2026-12-01
 
 ### Fixed
